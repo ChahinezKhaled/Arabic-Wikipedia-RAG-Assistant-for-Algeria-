@@ -1,0 +1,100 @@
+{"id": "h01", "question": "متى استقلت الجزائر عن فرنسا؟", "article": "عيد استقلال الجزائر", "aliases": ["استقلال الجزائر", "ثورة التحرير الجزائرية"], "category": "history", "dialect": "msa"}
+{"id": "h02", "question": "وقتاش استقلت الجزائر؟", "article": "عيد استقلال الجزائر", "aliases": ["استقلال الجزائر", "ثورة التحرير الجزائرية"], "category": "history", "dialect": "darja"}
+{"id": "h03", "question": "ما هي أهم محطات الثورة التحريرية الجزائرية؟", "article": "ثورة التحرير الجزائرية", "aliases": ["الثورة التحريرية الجزائرية"], "category": "history", "dialect": "msa"}
+{"id": "h04", "question": "علاش قامت الثورة التحريرية في الجزائر؟", "article": "ثورة التحرير الجزائرية", "aliases": ["الثورة التحريرية الجزائرية"], "category": "history", "dialect": "darja"}
+{"id": "h05", "question": "في أي تاريخ اندلعت ثورة أول نوفمبر؟", "article": "ثورة التحرير الجزائرية", "aliases": ["الثورة التحريرية الجزائرية", "ثورة أول نوفمبر"], "category": "history", "dialect": "msa"}
+{"id": "h06", "question": "ما هي اتفاقيات إيفيان وما الذي نصت عليه؟", "article": "اتفاقيات إيفيان", "aliases": [], "category": "history", "dialect": "msa"}
+{"id": "h07", "question": "متى بدأ الاحتلال الفرنسي للجزائر؟", "article": "الجزائر (المستعمرة الفرنسية)", "aliases": ["الاحتلال الفرنسي للجزائر", "الاستعمار الفرنسي للجزائر"], "category": "history", "dialect": "msa"}
+{"id": "h08", "question": "وقتاش دخلت فرنسا للجزائر؟", "article": "الجزائر (المستعمرة الفرنسية)", "aliases": ["الاحتلال الفرنسي للجزائر", "الاستعمار الفرنسي للجزائر"], "category": "history", "dialect": "darja"}
+{"id": "h09", "question": "من هو مؤسس الدولة الرستمية؟", "article": "رستميون", "aliases": ["الدولة الرستمية"], "category": "history", "dialect": "msa"}
+{"id": "h10", "question": "ما هي عاصمة الدولة الرستمية؟", "article": "تيارت", "aliases": ["الدولة الرستمية", "تاهرت", "رستميون"], "category": "history", "dialect": "msa"}
+{"id": "h11", "question": "ما هي عاصمة الدولة الزيانية؟", "article": "بنو زيان", "aliases": ["الدولة الزيانية"], "category": "history", "dialect": "msa"}
+{"id": "h12", "question": "واش هو المغرب الأوسط؟", "article": "المغرب الأوسط", "aliases": [], "category": "history", "dialect": "darja"}
+{"id": "h13", "question": "متى وقعت حرب الرمال؟", "article": "حرب الرمال", "aliases": [], "category": "history", "dialect": "msa"}
+{"id": "h14", "question": "واش هي العشرية السوداء في الجزائر؟", "article": "العشرية السوداء في الجزائر", "aliases": ["الحرب الأهلية الجزائرية"], "category": "history", "dialect": "darja"}
+{"id": "h15", "question": "متى بدأ الحراك الجزائري؟", "article": "الحراك الشعبي (الجزائر)", "aliases": ["الحراك الجزائري"], "category": "history", "dialect": "msa"}
+{"id": "h16", "question": "شكون هو يوغرطة؟", "article": "يوغرطة", "aliases": [], "category": "history", "dialect": "darja"}
+{"id": "h17", "question": "من هو ماسينيسا؟", "article": "ماسينيسا", "aliases": [], "category": "history", "dialect": "msa"}
+{"id": "h18", "question": "متى تأسست جبهة التحرير الوطني؟", "article": "جبهة التحرير الوطني (الجزائر)", "aliases": ["جبهة التحرير الوطني"], "category": "history", "dialect": "msa"}
+{"id": "h19", "question": "وقتاش تأسست إيالة الجزائر؟", "article": "إيالة الجزائر", "aliases": [], "category": "history", "dialect": "darja"}
+{"id": "g01", "question": "أين تقع الجزائر جغرافياً؟", "article": "جغرافيا الجزائر", "aliases": [], "category": "geography", "dialect": "msa"}
+{"id": "g02", "question": "ما هو الأطلس التلي؟", "article": "الأطلس التلي", "aliases": [], "category": "geography", "dialect": "msa"}
+{"id": "g03", "question": "ما هو الأطلس الصحراوي؟", "article": "الأطلس الصحراوي", "aliases": [], "category": "geography", "dialect": "msa"}
+{"id": "g04", "question": "ما هي الهضاب العليا في الجزائر؟", "article": "الهضاب العليا", "aliases": [], "category": "geography", "dialect": "msa"}
+{"id": "g05", "question": "أين تقع منطقة الأهقار؟", "article": "جبال هقار", "aliases": ["الأهقار"], "category": "geography", "dialect": "msa"}
+{"id": "g06", "question": "واش هي مميزات الطاسيلي ناجر؟", "article": "طاسيلي ناجر", "aliases": ["الطاسيلي ناجر"], "category": "geography", "dialect": "darja"}
+{"id": "g07", "question": "ما هو أعلى جبل في الجزائر؟", "article": "تاهات", "aliases": ["جبل تاهات"], "category": "geography", "dialect": "msa"}
+{"id": "g08", "question": "شحال يوصل ارتفاع جبل تاهات؟", "article": "تاهات", "aliases": ["جبل تاهات"], "category": "geography", "dialect": "darja"}
+{"id": "g09", "question": "ما هو شط ملغيغ؟", "article": "شط ملغيغ", "aliases": [], "category": "geography", "dialect": "msa"}
+{"id": "g10", "question": "ما هو العرق الشرقي الكبير؟", "article": "العرق الشرقي الكبير", "aliases": [], "category": "geography", "dialect": "msa"}
+{"id": "g11", "question": "واش هي الصحراء الجزائرية؟", "article": "الصحراء الجزائرية", "aliases": ["الصحراء الكبرى"], "category": "geography", "dialect": "darja"}
+{"id": "g12", "question": "ما هي مميزات الحظيرة الثقافية للأهقار؟", "article": "الحظيرة الثقافية للأهقار", "aliases": ["الحظيرة الوطنية للأهقار"], "category": "geography", "dialect": "msa"}
+{"id": "g13", "question": "أين تقع الحظيرة الثقافية طاسيلي ناجر؟", "article": "الحظيرة الثقافية طاسيلي ناجر", "aliases": ["الحظيرة الوطنية للطاسيلي"], "category": "geography", "dialect": "msa"}
+{"id": "g14", "question": "ما هي أكبر ولاية جزائرية من حيث المساحة؟", "article": "تمنراست", "aliases": [], "category": "geography", "dialect": "msa"}
+{"id": "g15", "question": "كيفاش هو مناخ الجزائر؟", "article": "جغرافيا الجزائر", "aliases": [], "category": "geography", "dialect": "darja"}
+{"id": "c01", "question": "ما هي عاصمة الجزائر؟", "article": "الجزائر (مدينة)", "aliases": ["الجزائر", "مدينة الجزائر"], "category": "cities", "dialect": "msa"}
+{"id": "c02", "question": "ما هي ثاني أكبر مدينة في الجزائر؟", "article": "وهران", "aliases": [], "category": "cities", "dialect": "msa"}
+{"id": "c03", "question": "واش تشتهر بيه مدينة قسنطينة؟", "article": "قسنطينة", "aliases": [], "category": "cities", "dialect": "darja"}
+{"id": "c04", "question": "أين تقع مدينة عنابة؟", "article": "عنابة", "aliases": [], "category": "cities", "dialect": "msa"}
+{"id": "c05", "question": "ما هي مميزات مدينة تلمسان؟", "article": "تلمسان", "aliases": [], "category": "cities", "dialect": "msa"}
+{"id": "c06", "question": "ما هي مدينة تيمقاد الأثرية؟", "article": "تيمقاد", "aliases": [], "category": "cities", "dialect": "msa"}
+{"id": "c07", "question": "وين جايّة مدينة تيمقاد؟", "article": "تيمقاد", "aliases": [], "category": "cities", "dialect": "darja"}
+{"id": "c08", "question": "أين تقع مدينة جميلة الأثرية؟", "article": "جميلة (مدينة أثرية)", "aliases": ["جميلة"], "category": "cities", "dialect": "msa"}
+{"id": "c09", "question": "ما هي مدينة تيبازة الأثرية؟", "article": "تيبازة", "aliases": [], "category": "cities", "dialect": "msa"}
+{"id": "c10", "question": "ما هي مميزات مدينة بجاية؟", "article": "بجاية", "aliases": [], "category": "cities", "dialect": "msa"}
+{"id": "c11", "question": "وين كاينة مدينة غرداية؟", "article": "غرداية", "aliases": [], "category": "cities", "dialect": "darja"}
+{"id": "c12", "question": "ما هي مدينة تمنراست؟", "article": "تمنراست", "aliases": [], "category": "cities", "dialect": "msa"}
+{"id": "c13", "question": "بماذا تشتهر مدينة جانت؟", "article": "جانت", "aliases": [], "category": "cities", "dialect": "msa"}
+{"id": "c14", "question": "ما هي مدينة ورقلة؟", "article": "ورقلة", "aliases": [], "category": "cities", "dialect": "msa"}
+{"id": "c15", "question": "ما هي قصبة الجزائر؟", "article": "قصبة الجزائر", "aliases": [], "category": "cities", "dialect": "msa"}
+{"id": "k01", "question": "ما هي أشهر الأطباق في المطبخ الجزائري؟", "article": "مطبخ جزائري", "aliases": ["المطبخ الجزائري"], "category": "culture", "dialect": "msa"}
+{"id": "k02", "question": "واش هي أشهر أكلة في الجزائر؟", "article": "مطبخ جزائري", "aliases": ["المطبخ الجزائري", "كسكس"], "category": "culture", "dialect": "darja"}
+{"id": "k03", "question": "ما هو الكسكس؟", "article": "كسكس", "aliases": [], "category": "culture", "dialect": "msa"}
+{"id": "k04", "question": "ما هي الشخشوخة الجزائرية؟", "article": "شخشوخة", "aliases": [], "category": "culture", "dialect": "msa"}
+{"id": "k05", "question": "ما هي مميزات الزي التقليدي الجزائري؟", "article": "لباس تقليدي جزائري", "aliases": ["الزي التقليدي الجزائري"], "category": "culture", "dialect": "msa"}
+{"id": "k06", "question": "ما هو القفطان؟", "article": "قفطان", "aliases": ["القفطان"], "category": "culture", "dialect": "msa"}
+{"id": "k07", "question": "ما هو فن الراي؟", "article": "راي (موسيقى)", "aliases": ["الراي"], "category": "culture", "dialect": "msa"}
+{"id": "k08", "question": "شنو هو المالوف؟", "article": "مالوف", "aliases": ["المالوف"], "category": "culture", "dialect": "darja"}
+{"id": "k09", "question": "ما هو جامع كتشاوة في الجزائر؟", "article": "جامع كتشاوة", "aliases": [], "category": "culture", "dialect": "msa"}
+{"id": "k10", "question": "من هم الأمازيغ؟", "article": "أمازيغ", "aliases": ["الأمازيغ"], "category": "culture", "dialect": "msa"}
+{"id": "k11", "question": "ما هي اللغة الأمازيغية؟", "article": "لغات أمازيغية", "aliases": ["اللغة الأمازيغية"], "category": "culture", "dialect": "msa"}
+{"id": "k12", "question": "شنو هي الدارجة الجزائرية؟", "article": "لهجة جزائرية", "aliases": ["الدارجة الجزائرية"], "category": "culture", "dialect": "darja"}
+{"id": "k13", "question": "ما هو عيد الاستقلال في الجزائر؟", "article": "عيد استقلال الجزائر", "aliases": ["عيد الاستقلال (الجزائر)"], "category": "culture", "dialect": "msa"}
+{"id": "k14", "question": "واش هو رأس السنة الأمازيغية؟", "article": "تقويم أمازيغي", "aliases": ["رأس السنة الأمازيغية", "يناير"], "category": "culture", "dialect": "darja"}
+{"id": "k15", "question": "ما هو العلم الجزائري؟", "article": "علم الجزائر", "aliases": ["العلم الجزائري"], "category": "culture", "dialect": "msa"}
+{"id": "k16", "question": "ما هو النشيد الوطني الجزائري؟", "article": "قسما", "aliases": [], "category": "culture", "dialect": "msa"}
+{"id": "p01", "question": "من هو الأمير عبد القادر؟", "article": "عبد القادر الجزائري", "aliases": ["الأمير عبد القادر"], "category": "people", "dialect": "msa"}
+{"id": "p02", "question": "شكون هو الأمير عبد القادر؟", "article": "عبد القادر الجزائري", "aliases": ["الأمير عبد القادر"], "category": "people", "dialect": "darja"}
+{"id": "p03", "question": "من هي لالة فاطمة نسومر؟", "article": "فاطمة نسومر", "aliases": ["لالة فاطمة نسومر"], "category": "people", "dialect": "msa"}
+{"id": "p04", "question": "من هو عبد الحميد بن باديس؟", "article": "عبد الحميد بن باديس", "aliases": [], "category": "people", "dialect": "msa"}
+{"id": "p05", "question": "من هو هواري بومدين؟", "article": "هواري بومدين", "aliases": [], "category": "people", "dialect": "msa"}
+{"id": "p06", "question": "شكون هو أول رئيس للجزائر بعد الاستقلال؟", "article": "أحمد بن بلة", "aliases": [], "category": "people", "dialect": "darja"}
+{"id": "p07", "question": "من هو محمد بوضياف؟", "article": "محمد بوضياف", "aliases": [], "category": "people", "dialect": "msa"}
+{"id": "p08", "question": "من هو عبد العزيز بوتفليقة؟", "article": "عبد العزيز بوتفليقة", "aliases": [], "category": "people", "dialect": "msa"}
+{"id": "p09", "question": "من هو رئيس الجزائر الحالي؟", "article": "عبد المجيد تبون", "aliases": ["رئيس الجزائر"], "category": "people", "dialect": "msa"}
+{"id": "p10", "question": "من هو العربي بن مهيدي؟", "article": "العربي بن مهيدي", "aliases": [], "category": "people", "dialect": "msa"}
+{"id": "p11", "question": "من هي آسيا جبار؟", "article": "آسيا جبار", "aliases": [], "category": "people", "dialect": "msa"}
+{"id": "p12", "question": "شكون هو كاتب ياسين؟", "article": "كاتب ياسين", "aliases": [], "category": "people", "dialect": "darja"}
+{"id": "p13", "question": "من هو مولود معمري؟", "article": "مولود معمري", "aliases": [], "category": "people", "dialect": "msa"}
+{"id": "p14", "question": "من هو مالك بن نبي؟", "article": "مالك بن نبي", "aliases": [], "category": "people", "dialect": "msa"}
+{"id": "p15", "question": "من هو كريم بلقاسم؟", "article": "كريم بلقاسم", "aliases": [], "category": "people", "dialect": "msa"}
+{"id": "e01", "question": "ما هو دور سوناطراك في اقتصاد الجزائر؟", "article": "سوناطراك", "aliases": [], "category": "politics_economy", "dialect": "msa"}
+{"id": "e02", "question": "شنو هي العملة الرسمية في الجزائر؟", "article": "دينار جزائري", "aliases": ["الدينار الجزائري"], "category": "politics_economy", "dialect": "darja"}
+{"id": "e03", "question": "ما هي أهم صادرات الجزائر؟", "article": "اقتصاد الجزائر", "aliases": [], "category": "politics_economy", "dialect": "msa"}
+{"id": "e04", "question": "ما هو النظام السياسي في الجزائر؟", "article": "سياسة الجزائر", "aliases": [], "category": "politics_economy", "dialect": "msa"}
+{"id": "e05", "question": "ما هو البرلمان الجزائري؟", "article": "البرلمان الجزائري", "aliases": [], "category": "politics_economy", "dialect": "msa"}
+{"id": "e06", "question": "ما هي مهام المجلس الشعبي الوطني؟", "article": "المجلس الشعبي الوطني", "aliases": [], "category": "politics_economy", "dialect": "msa"}
+{"id": "e07", "question": "ما هو دور جبهة التحرير الوطني بعد الاستقلال؟", "article": "جبهة التحرير الوطني (الجزائر)", "aliases": ["جبهة التحرير الوطني"], "category": "politics_economy", "dialect": "msa"}
+{"id": "e08", "question": "ما هي أهم الموارد الطبيعية في الجزائر؟", "article": "اقتصاد الجزائر", "aliases": [], "category": "politics_economy", "dialect": "msa"}
+{"id": "e09", "question": "واش هو دور الزراعة في الاقتصاد الجزائري؟", "article": "الزراعة في الجزائر", "aliases": ["الفلاحة في الجزائر"], "category": "politics_economy", "dialect": "darja"}
+{"id": "e10", "question": "ما هو دور الطاقة في اقتصاد الجزائر؟", "article": "الطاقة في الجزائر", "aliases": ["بورصة الجزائر"], "category": "politics_economy", "dialect": "msa"}
+{"id": "e11", "question": "ما هو الطريق السيار شرق-غرب؟", "article": "الطريق السيار شرق-غرب (الجزائر)", "aliases": ["الطريق السيار شرق-غرب"], "category": "politics_economy", "dialect": "msa"}
+{"id": "e12", "question": "ما هو مترو الجزائر؟", "article": "مترو الجزائر العاصمة", "aliases": ["مترو الجزائر"], "category": "politics_economy", "dialect": "msa"}
+{"id": "e13", "question": "ما هي الخطوط الجوية الجزائرية؟", "article": "الخطوط الجوية الجزائرية", "aliases": [], "category": "politics_economy", "dialect": "msa"}
+{"id": "e14", "question": "شحال من سكان الجزائر تقريباً؟", "article": "التركيبة السكانية في الجزائر", "aliases": ["سكان الجزائر", "جزائريون"], "category": "politics_economy", "dialect": "darja"}
+{"id": "s01", "question": "من هو رياض محرز؟", "article": "رياض محرز", "aliases": [], "category": "sports", "dialect": "msa"}
+{"id": "s02", "question": "واش هو إنجاز منتخب الجزائر في كأس أفريقيا 2019؟", "article": "منتخب الجزائر لكرة القدم", "aliases": [], "category": "sports", "dialect": "darja"}
+{"id": "s03", "question": "ما هو فريق مولودية الجزائر؟", "article": "مولودية الجزائر", "aliases": [], "category": "sports", "dialect": "msa"}
+{"id": "s04", "question": "ما هي شبيبة القبائل؟", "article": "شبيبة القبائل", "aliases": [], "category": "sports", "dialect": "msa"}
+{"id": "s05", "question": "شكون هو رابح ماجر؟", "article": "رابح ماجر", "aliases": [], "category": "sports", "dialect": "darja"}
+{"id": "s06", "question": "ما هو ملعب نيلسون مانديلا؟", "article": "ملعب نيلسون مانديلا (الجزائر)", "aliases": ["ملعب نيلسون مانديلا"], "category": "sports", "dialect": "msa"}
