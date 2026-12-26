@@ -47,6 +47,8 @@ any-language typing, and built-in voice input (speech-to-text) so users can talk
 │   ├── run_backend.slurm      # GPU job: run FastAPI with real models
 │   ├── ssh_tunnel.sh          # Opens SSH port-forward from laptop to compute node
 │   └── README.md              # Slurm / SSH tunnel walkthrough
+├── Dockerfile                 # Single-container build: React UI + mock index + FastAPI
+├── .dockerignore
 ├── .env.example               # All configuration variables
 └── README.md
 ```
@@ -255,6 +257,46 @@ ssh -N -L 8000:<compute-node>:8000 <user>@<cluster-login>
 ```
 
 Then open <http://localhost:8000>.
+
+---
+
+## Free deployment (Docker + Render)
+
+The repository includes a production `Dockerfile` that:
+
+1. builds the React frontend with Node 22,
+2. installs the CPU backend dependencies,
+3. builds the mock retrieval index from the committed `backend/data/articles.json` at image build time,
+4. serves both the API and the built UI from FastAPI on `0.0.0.0:$PORT`.
+
+### Deploy on Render (free web service)
+
+1. Push the repository to GitHub.
+2. Go to [render.com](https://render.com) → **New +** → **Web Service** → connect the GitHub repo.
+3. Choose **Runtime: Docker** (Render auto-detects the root `Dockerfile`), branch `main`,
+   instance type **Free**.
+4. Set **Health Check Path** to `/api/health`.
+5. Add environment variables if desired:
+   - `RAG_MODE=mock` (default in the image)
+   - `STREAM_DELAY_MS=8` (faster streaming response on free CPU)
+6. Click **Deploy Web Service** and wait for the build to finish. Render provides a public
+   `https://<service-name>.onrender.com` URL.
+
+Free Render notes: the service sleeps after inactivity and cold-starts on the next request, and the
+container filesystem is ephemeral (chat history in SQLite resets on redeploy/restart). The mock index
+and frontend are baked into the image, so no runtime build or model download is needed.
+
+### Run the container locally (optional)
+
+```bash
+docker build -t maarifa-rag .
+docker run --rm -p 7860:7860 maarifa-rag
+# open http://127.0.0.1:7860
+```
+
+The same image works on other Docker-friendly hosts (Hugging Face Spaces uses port `7860` by
+default; Koyeb/Fly/Railway inject `PORT`). For real GPU models, deploy on a GPU host or use the
+Slurm workflow above instead.
 
 ---
 
